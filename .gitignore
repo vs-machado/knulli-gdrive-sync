@@ -1,0 +1,4 @@
+sync/backups/
+sync/sync.log
+system/batocera.conf.bak
+*.bak
